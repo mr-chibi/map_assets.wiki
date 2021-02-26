@@ -4,4 +4,4 @@
 * **/function minigames:commands/remove** - Removes "Join" or "Leave" armorstand in a 5 block radius.
 
 ## Player Commands:
-* **/trigger checkpoint ** - teleports the player to a checkpoint.
+* **/trigger checkpoint** - teleports the player to a checkpoint.
